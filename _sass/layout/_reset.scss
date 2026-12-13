@@ -70,17 +70,14 @@ a {
   color: var(--global-link-color);
 }
 
-/* Apply focus state */
-
+/* Show a focus ring for keyboard navigation only. */
 a:focus {
-  @extend %tab-focus;
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
 }
 
-/* Remove outline from links */
-
-a:hover,
-a:active {
-  outline: 0;
+a:focus:not(:focus-visible) {
+  outline: none;
 }
 
 /* Prevent sub and sup affecting line-height in all browsers */
