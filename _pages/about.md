@@ -20,8 +20,6 @@ I also work on multimodal silent-speech decoding through [Neurotech@Berkeley](ht
 
 At [Varex Imaging](https://www.vareximaging.com/), I developed Geant4 simulations and multi-material phantom workflows to evaluate charge-sharing correction for photon-counting CT detectors, demonstrating a 2× SNR improvement in simulation and measured data. I also co-authored a submission to [SPIE Medical Imaging 2027](https://spie.org/conferences-and-exhibitions/medical-imaging) and built tools to improve calibration and quantitative analysis.
 
-At [Liferiver Biotech](https://www.liferiver.com.cn/) in Shanghai, I wrote PCR and RT-PCR kit manuals for global sales and learned about diagnostic workflows, technical documentation, testing standards, and regulatory processes.
-
 ## Leadership & Service
 
 As Webmaster for the [Bioengineering Honor Society (BioEHS)](https://bioehs.studentorg.berkeley.edu/), I maintain the website and candidate portal, using Django for the backend and React/JavaScript for the frontend, and build resources for Bioengineering undergraduates.
@@ -31,10 +29,10 @@ As Co-Vice President of Berkeley's [Bioengineering Mentorship Program (BMP)](htt
 ## Projects
 
 **[3D Room Reconstruction from Reflections](https://alone10124.github.io/cs180_final_project/) (CS 180)**<br>
-We combined photos of a mirrored ornament into a 360° panorama, removed the photographer by blending views, and reconstructed the room with Pano2Room. On simulated rooms, my U-Net improved panorama PSNR from 17.7 to 23.6 dB. See my [other CS 180 projects](/cs180/) and the [course site](https://cal-cs180.github.io/fa26/).
+We combined photos of a mirrored ornament into a 360° panorama, removed the photographer by blending views, and reconstructed the room with Pano2Room. See my [other CS 180 projects](/cs180/) and the [course site](https://cal-cs180.github.io/fa26/).
 
 **[Cyclic EPI for Quantitative MRI](files/ee290.pdf) (EE 290)**<br>
-I helped develop a PyPulseq sequence that shifts the starting line in k-space between shots to reconstruct a full image at each echo time. In KomaMRI simulations, we eliminated geometric shifts of up to 17 voxels. We also scanned a head phantom on a GE 3 T MRI scanner.
+I  co-develop a PyPulseq sequence that shifts the starting line in k-space between shots to reconstruct a full image at each echo time. In KomaMRI simulations, we eliminated geometric shifts of up to 17 voxels. We also scanned a head phantom on a GE 3 T MRI scanner.
 
 **Vision-Guided Drone Delivery (EECS 106A)**<br>
 I helped write and flight-test ROS 2 software that used GPS to approach the drop zone and a downward-facing camera to guide the PX4 autopilot during descent. Our drone landed autonomously within 30 cm of the target center.
